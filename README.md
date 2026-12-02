@@ -13,10 +13,12 @@ App đọc bản mới nhất tại:
 https://github.com/TrongViet94/batchlite-releases/releases/latest/download/update.xml
 ```
 
-Phát hành (từ repo mã nguồn): tăng `<Version>` trong `src\BatchLite\BatchLite.csproj`, rồi
+Phát hành (từ repo mã nguồn, đã commit hết):
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File tools\make-update.ps1 -GitHubRepo TrongViet94/batchlite-releases
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\make-update.ps1
 ```
+
+Phiên bản `MAJOR.MINOR.PATCH`: MAJOR.MINOR đặt tay trong `<Version>` của `src\BatchLite\BatchLite.csproj`, PATCH script tự tăng theo git tag. Bản đổi **MAJOR** cần làm thêm ở trạm (nạp PLC / sửa tag KepServer / CSDL) — xem ghi chú của Release.
 
 Phần mềm chỉ chạy khi có file bản quyền (`.lic`) của trạm.
